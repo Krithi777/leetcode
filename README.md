@@ -70,6 +70,7 @@
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Krithi777/leetcode/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/Krithi777/leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/Krithi777/leetcode/tree/main/1991-find-the-middle-index-in-array/) | Easy |
+| [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Krithi777/leetcode/tree/main/2001-number-of-pairs-of-interchangeable-rectangles/) | Medium |
 | [2574-left-and-right-sum-differences](https://github.com/Krithi777/leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [3028-ant-on-the-boundary](https://github.com/Krithi777/leetcode/tree/main/3028-ant-on-the-boundary/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/Krithi777/leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
@@ -94,6 +95,7 @@
 | [0740-delete-and-earn](https://github.com/Krithi777/leetcode/tree/main/0740-delete-and-earn/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/Krithi777/leetcode/tree/main/0904-fruit-into-baskets/) | Medium |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Krithi777/leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Krithi777/leetcode/tree/main/2001-number-of-pairs-of-interchangeable-rectangles/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -173,6 +175,7 @@
 | [0441-arranging-coins](https://github.com/Krithi777/leetcode/tree/main/0441-arranging-coins/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/Krithi777/leetcode/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Krithi777/leetcode/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
+| [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Krithi777/leetcode/tree/main/2001-number-of-pairs-of-interchangeable-rectangles/) | Medium |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Krithi777/leetcode/tree/main/2816-double-a-number-represented-as-a-linked-list/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
@@ -341,6 +344,7 @@
 | [0594-longest-harmonious-subsequence](https://github.com/Krithi777/leetcode/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/Krithi777/leetcode/tree/main/0692-top-k-frequent-words/) | Medium |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Krithi777/leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Krithi777/leetcode/tree/main/2001-number-of-pairs-of-interchangeable-rectangles/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -595,4 +599,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0139-word-break](https://github.com/Krithi777/leetcode/tree/main/0139-word-break/) | Medium |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Krithi777/leetcode/tree/main/2001-number-of-pairs-of-interchangeable-rectangles/) | Medium |
 <!---LeetCode Topics End-->
