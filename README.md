@@ -562,6 +562,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0183-customers-who-never-order](https://github.com/Krithi777/leetcode/tree/main/0183-customers-who-never-order/) | Easy |
+| [0584-find-customer-referee](https://github.com/Krithi777/leetcode/tree/main/0584-find-customer-referee/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
