@@ -578,6 +578,7 @@
 | [0619-biggest-single-number](https://github.com/Krithi777/leetcode/tree/main/0619-biggest-single-number/) | Easy |
 | [0620-not-boring-movies](https://github.com/Krithi777/leetcode/tree/main/0620-not-boring-movies/) | Easy |
 | [0627-swap-sex-of-employees](https://github.com/Krithi777/leetcode/tree/main/0627-swap-sex-of-employees/) | Easy |
+| [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/Krithi777/leetcode/tree/main/1050-actors-and-directors-who-cooperated-at-least-three-times/) | Easy |
 | [1148-article-views-i](https://github.com/Krithi777/leetcode/tree/main/1148-article-views-i/) | Easy |
 | [1683-invalid-tweets](https://github.com/Krithi777/leetcode/tree/main/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/Krithi777/leetcode/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
