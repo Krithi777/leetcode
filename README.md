@@ -575,6 +575,7 @@
 | [0596-classes-with-at-least-5-students](https://github.com/Krithi777/leetcode/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 | [0607-sales-person](https://github.com/Krithi777/leetcode/tree/main/0607-sales-person/) | Easy |
 | [0610-triangle-judgement](https://github.com/Krithi777/leetcode/tree/main/0610-triangle-judgement/) | Easy |
+| [0619-biggest-single-number](https://github.com/Krithi777/leetcode/tree/main/0619-biggest-single-number/) | Easy |
 | [1148-article-views-i](https://github.com/Krithi777/leetcode/tree/main/1148-article-views-i/) | Easy |
 | [1683-invalid-tweets](https://github.com/Krithi777/leetcode/tree/main/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/Krithi777/leetcode/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
