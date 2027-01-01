@@ -174,6 +174,7 @@
 | [0415-add-strings](https://github.com/Krithi777/leetcode/tree/main/0415-add-strings/) | Easy |
 | [0441-arranging-coins](https://github.com/Krithi777/leetcode/tree/main/0441-arranging-coins/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/Krithi777/leetcode/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [1137-n-th-tribonacci-number](https://github.com/Krithi777/leetcode/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Krithi777/leetcode/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/Krithi777/leetcode/tree/main/2001-number-of-pairs-of-interchangeable-rectangles/) | Medium |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/Krithi777/leetcode/tree/main/2816-double-a-number-represented-as-a-linked-list/) | Medium |
@@ -530,6 +531,7 @@
 | [0740-delete-and-earn](https://github.com/Krithi777/leetcode/tree/main/0740-delete-and-earn/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/Krithi777/leetcode/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0983-minimum-cost-for-tickets](https://github.com/Krithi777/leetcode/tree/main/0983-minimum-cost-for-tickets/) | Medium |
+| [1137-n-th-tribonacci-number](https://github.com/Krithi777/leetcode/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/Krithi777/leetcode/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/Krithi777/leetcode/tree/main/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium |
 ## Memoization
@@ -537,6 +539,7 @@
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/Krithi777/leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [0139-word-break](https://github.com/Krithi777/leetcode/tree/main/0139-word-break/) | Medium |
+| [1137-n-th-tribonacci-number](https://github.com/Krithi777/leetcode/tree/main/1137-n-th-tribonacci-number/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
