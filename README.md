@@ -332,6 +332,7 @@
 | [0022-generate-parentheses](https://github.com/Krithi777/leetcode/tree/main/0022-generate-parentheses/) | Medium |
 | [0058-length-of-last-word](https://github.com/Krithi777/leetcode/tree/main/0058-length-of-last-word/) | Easy |
 | [0071-simplify-path](https://github.com/Krithi777/leetcode/tree/main/0071-simplify-path/) | Medium |
+| [0072-edit-distance](https://github.com/Krithi777/leetcode/tree/main/0072-edit-distance/) | Medium |
 | [0079-word-search](https://github.com/Krithi777/leetcode/tree/main/0079-word-search/) | Medium |
 | [0091-decode-ways](https://github.com/Krithi777/leetcode/tree/main/0091-decode-ways/) | Medium |
 | [0139-word-break](https://github.com/Krithi777/leetcode/tree/main/0139-word-break/) | Medium |
@@ -529,6 +530,7 @@
 | [0063-unique-paths-ii](https://github.com/Krithi777/leetcode/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Krithi777/leetcode/tree/main/0064-minimum-path-sum/) | Medium |
 | [0070-climbing-stairs](https://github.com/Krithi777/leetcode/tree/main/0070-climbing-stairs/) | Easy |
+| [0072-edit-distance](https://github.com/Krithi777/leetcode/tree/main/0072-edit-distance/) | Medium |
 | [0091-decode-ways](https://github.com/Krithi777/leetcode/tree/main/0091-decode-ways/) | Medium |
 | [0120-triangle](https://github.com/Krithi777/leetcode/tree/main/0120-triangle/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Krithi777/leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
