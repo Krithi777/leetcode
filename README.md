@@ -342,6 +342,7 @@
 | [0639-decode-ways-ii](https://github.com/Krithi777/leetcode/tree/main/0639-decode-ways-ii/) | Hard |
 | [0692-top-k-frequent-words](https://github.com/Krithi777/leetcode/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0709-to-lower-case](https://github.com/Krithi777/leetcode/tree/main/0709-to-lower-case/) | Easy |
+| [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/Krithi777/leetcode/tree/main/0712-minimum-ascii-delete-sum-for-two-strings/) | Medium |
 | [0844-backspace-string-compare](https://github.com/Krithi777/leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Krithi777/leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1143-longest-common-subsequence](https://github.com/Krithi777/leetcode/tree/main/1143-longest-common-subsequence/) | Medium |
@@ -547,6 +548,7 @@
 | [0416-partition-equal-subset-sum](https://github.com/Krithi777/leetcode/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0576-out-of-boundary-paths](https://github.com/Krithi777/leetcode/tree/main/0576-out-of-boundary-paths/) | Medium |
 | [0639-decode-ways-ii](https://github.com/Krithi777/leetcode/tree/main/0639-decode-ways-ii/) | Hard |
+| [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/Krithi777/leetcode/tree/main/0712-minimum-ascii-delete-sum-for-two-strings/) | Medium |
 | [0740-delete-and-earn](https://github.com/Krithi777/leetcode/tree/main/0740-delete-and-earn/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/Krithi777/leetcode/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0931-minimum-falling-path-sum](https://github.com/Krithi777/leetcode/tree/main/0931-minimum-falling-path-sum/) | Medium |
@@ -633,6 +635,7 @@
 ## Longest Common Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/Krithi777/leetcode/tree/main/0712-minimum-ascii-delete-sum-for-two-strings/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/Krithi777/leetcode/tree/main/1143-longest-common-subsequence/) | Medium |
 ## 0-1 Knapsack
 | Problem Name | Difficulty |
